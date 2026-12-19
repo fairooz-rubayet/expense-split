@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""expense-split — shared-expense splitting with minimal settlements.
+"""expense-split, shared-expense splitting with minimal settlements.
 
 Money is integer cents. Expenses split equally among participants; leftover
 cents from indivisible amounts go to the first participants deterministically.
